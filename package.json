@@ -1,0 +1,21 @@
+{
+  "name": "santododia-backend",
+  "version": "1.0.0",
+  "description": "Back-end do projeto Santo do Dia",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
